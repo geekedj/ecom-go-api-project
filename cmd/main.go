@@ -6,7 +6,7 @@ import (
 	"os"
 
 	"github.com/jackc/pgx/v5"
-	"github.com/sikozonpc/ecom/internal/env"
+	"internal/env"
 )
 
 func main() {
